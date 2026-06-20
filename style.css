@@ -1,0 +1,42 @@
+/* Compact styling for Pokémon cards */
+:root{
+  --bg:#0b233f;
+  --card:#ffee00;
+  --accent:#dc1e1e;
+  --time:#0095e5;
+  --muted:#19222a;
+  --gap:16px;
+  font-family: Inter, Arial, Helvetica, sans-serif;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:var(--bg);color:#111}
+#cards{max-width:1200px;margin:28px auto;padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--gap)}
+.card{background:var(--card);border-radius:16px;padding:18px;position:relative;box-shadow:0 12px 20px rgba(0,0,0,0.25);min-height:420px;display:flex;flex-direction:column;justify-content:space-between}
+.card-id{position:absolute;top:12px;right:12px;background:var(--accent);color:#fff;padding:6px 10px;border-radius:10px;font-weight:700}
+.card h2{margin:8px 0 4px;font-size:1.15rem;text-align:center}
+.card img{display:block;margin:10px auto;max-width:170px;width:100%;height:auto}
+.types{display:block;margin:6px auto;padding:8px 14px;border-radius:999px;background:rgba(0,0,0,0.06);font-weight:700;text-align:center}
+.card p{margin:6px 0;padding:0;font-size:0.95rem}
+.card .weaknesses{color:var(--muted);font-weight:700}
+.spawn-time{
+  position:absolute;
+  left:-8px;
+  bottom:-8px;
+  background:var(--time);
+  color:#fff;
+  padding:6px 10px;
+  border-radius:999px;
+  font-weight:700;
+  font-size:0.82rem;
+  box-shadow:0 6px 14px rgba(0,0,0,0.28);
+  z-index:12;
+}
+
+/* Controls (if present) */
+.controls{max-width:1200px;margin:8px auto 0;display:flex;gap:10px;align-items:center;padding:0 12px}
+.controls input, .controls select, .controls button{padding:10px 12px;border-radius:10px;border:0;outline:0}
+.controls input{flex:1}
+.controls button{background:#1d6e32;color:#fff;font-weight:700}
+
+@media (max-width:620px){#cards{grid-template-columns:repeat(auto-fit,minmax(180px,1fr));} .card{min-height:380px}}

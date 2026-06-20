@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Pokémon Explorer</title>
+</head>
+<body>
+    <div class="container">
+        <header style="text-align:center;padding:12px 0;">
+            <img src="97c2c16d215737b8f997dbdd882f703a1c69a527.gif" alt="logo" style="max-width:520px;width:100%;height:auto;">
+        </header>
+
+        <div class="controls" style="max-width:1200px;margin:0 auto 12px;padding:0 12px;display:flex;gap:10px;align-items:center;">
+            <input id="searchInput" placeholder="Search by name or id" style="flex:1;padding:10px;border-radius:10px;border:0;" />
+            <select id="typeFilter" style="padding:10px;border-radius:10px;border:0;">
+                <option value="all">All types</option>
+                <option value="Grass">Grass</option>
+                <option value="Poison">Poison</option>
+                <option value="Fire">Fire</option>
+                <option value="Water">Water</option>
+                <option value="Bug">Bug</option>
+                <option value="Flying">Flying</option>
+                <option value="Electric">Electric</option>
+                <option value="Normal">Normal</option>
+            </select>
+            <select id="sortSelect" style="padding:10px;border-radius:10px;border:0;">
+                <option value="num">Sort by number</option>
+                <option value="name">Sort by name</option>
+            </select>
+            <button id="searchButton" style="padding:10px 14px;border-radius:10px;border:0;background:#1d6e32;color:#fff;font-weight:700;">Search</button>
+        </div>
+
+        <div id="cards"></div>
+    </div>
+
+    <script src="pokemons.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
